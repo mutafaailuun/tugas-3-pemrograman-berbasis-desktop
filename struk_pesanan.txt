@@ -1,0 +1,10 @@
+
+=== STRUK PESANAN ===
+Pisang Goreng	Rp10000.0
+Es teh manis	Rp5000.0
+DISKON: 30000 -Rp30000.0
+---------------------
+Total Item: Rp15000.0
+Total Diskon: Rp30000.0
+GRAND TOTAL: Rp0.0
+=====================
